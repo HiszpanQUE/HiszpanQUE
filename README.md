@@ -23,6 +23,8 @@
 ![PL/SQL](https://img.shields.io/badge/PL/SQL-F00000?style=flat&logoColor=white) 
 ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-0078D4?style=flat&logo=microsoftsqlserver&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=flat&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![NoSQL](https://img.shields.io/badge/NoSQL-4EA94B?style=flat&logoColor=white)
 <br>
 **Infrastructure:** 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white) 
@@ -35,3 +37,6 @@
 
 * **[Revenue Recognition System](https://github.com/HiszpanQUE/revenue-recognition-system)**  
   An Enterprise-class application built in C#. It implements advanced business and financial logic for systematic revenue recognition and accounting in accordance with market standards.
+
+* **[Airbnb - Property System](https://github.com/HiszpanQUE/airbnb-property-system)**  
+  A property rental backend built with Java, Spring Boot, and PostgreSQL. Implements JWT authentication in `HttpOnly` cookies with CSRF protection, rate limiting (Bucket4j), and booking conflict protection.
